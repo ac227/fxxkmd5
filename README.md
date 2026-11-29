@@ -275,8 +275,7 @@ A：删掉 `fxxkmd5.state.json` 重跑，或用与上次完全相同的参数 `-
 A：旧脚本用退出码误判；新版本以 stderr 是否含 `GPU 不可用` 及命中结果为准。请 `git pull` 后再 `./build.sh`。
 
 **Q：比 hashcat 慢？**  
-A：本工具侧重本地集成、中文日志、续跑与 profile；极限性能请用 hashcat 等成熟 GPU 框架。
-
+A: 这就是个臭脚本，哪能跟专业的比？
 ---
 
 ## 许可证
